@@ -1,14 +1,14 @@
 {
-  "builtAt": "2026-12-15T06:41:22.467Z",
+  "builtAt": "2026-12-21T18:59:52.311Z",
   "region": "Contiguous United States (Greater Boston focus)",
-  "marketCount": 14193,
+  "marketCount": 14165,
   "sources": [
     {
       "id": "massgis-dph",
       "name": "MassGIS / MDAR Farmers' Markets (statewide)",
       "url": "https://arcgisserver.digital.mass.gov/arcgisserver/rest/services/DPH/DPH_Farmers_Markets/MapServer/0",
       "license": "MassGIS data: free to use with attribution (MassGIS / MDAR)",
-      "fetchedAt": "2026-12-15",
+      "fetchedAt": "2026-12-21",
       "records": 264,
       "status": "ok"
     },
@@ -17,7 +17,7 @@
       "name": "MassGIS Additional Resources — Farmers' Markets export",
       "url": "https://services1.arcgis.com/ceiitspzDAHrdGO1/ArcGIS/rest/services/Additional_Resources/FeatureServer/35",
       "license": "MassGIS data: free to use with attribution (MassGIS / MDAR)",
-      "fetchedAt": "2026-12-15",
+      "fetchedAt": "2026-12-21",
       "records": 34,
       "status": "ok"
     },
@@ -26,7 +26,7 @@
       "name": "USDA National Farmers Market Directory (2014 export, via Esri StoryMaps)",
       "url": "https://services.arcgis.com/nzS0F0zdNLvs7nc8/arcgis/rest/services/Farmers_Markets_update/FeatureServer/0",
       "license": "U.S. Government work (public domain); hosted by Esri",
-      "fetchedAt": "2026-12-15",
+      "fetchedAt": "2026-12-21",
       "records": 7980,
       "status": "ok"
     },
@@ -35,8 +35,8 @@
       "name": "USDA FNS SNAP Retailer Locator (Farmers and Markets)",
       "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0",
       "license": "U.S. Government work (public domain)",
-      "fetchedAt": "2026-12-15",
-      "records": 6996,
+      "fetchedAt": "2026-12-21",
+      "records": 6952,
       "status": "ok"
     },
     {
@@ -54,10 +54,9 @@
       "name": "USDA ERS Food Access Research Atlas 2025 (low-income / low-access tracts)",
       "url": "https://www.ers.usda.gov/data-products/food-access-research-atlas/",
       "license": "U.S. Government work (public domain)",
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-21",
       "records": 45141,
-      "status": "snapshot",
-      "note": "Live fetch failed: HTTP 403 for https://gisportal.ers.usda.gov/server/rest/services/FARA/FARA_2025_StraightLine/MapServer/4/query?where=State%3D%27California%27+AND+%28LowIncomeTracts%3D1+OR+SD_SRAM_LA1and10%3D1%29&outFields=CensusTract20%2CLowIncomeTracts%2CSD_SRAM_LA1and10%2CSD_SRAM_LILATracts_1And10&outSR=4326&f=geojson&resultOffset=0&resultRecordCount=2000&maxAllowableOffset=0.0015&geometryPrecision=4&orderByFields=OBJECTID"
+      "status": "ok"
     },
     {
       "id": "usda-mars",

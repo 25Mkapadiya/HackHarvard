@@ -1,6 +1,6 @@
 # Dedupe report
 
-Generated 2026-12-21T18:59:52.311Z. Records from different sources within 150 m with name similarity ≥ 0.8 were merged.
+Generated 2026-12-28T20:02:51.914Z. Records from different sources within 150 m with name similarity ≥ 0.8 were merged.
 Review these for false merges.
 
 - Input records: 15230 (6952 confirm-only SNAP retailer records)

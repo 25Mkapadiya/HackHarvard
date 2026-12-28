@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated 2026-12-21T18:59:52.311Z.
+Generated 2026-12-28T20:02:51.914Z.
 
 - Markets: 14165
 - Schedules parsed into RRULEs: 4356 (31%)
